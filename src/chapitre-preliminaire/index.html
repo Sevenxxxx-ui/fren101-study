@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#3b2c62"><title>FREN 101 · Chapitre préliminaire</title>
+<link rel="stylesheet" href="../assets/hub.css">
+<style>
+:root{--ink:#241a3b;--accent:#503779;--line:#dcd2e8;--soft:#f5f0fa}
+.cp{max-width:1000px;margin:0 auto;padding:20px 18px 44px;color:var(--ink)}.cp main,.cp section{min-width:0}
+.cp h2{margin:1.2em 0 .5em}.cp p{line-height:1.6}.cp a:focus-visible,.cp button:focus-visible,.cp input:focus-visible,.cp textarea:focus-visible,.cp select:focus-visible{outline:3px solid #8b59bd;outline-offset:2px}
+.cp-jumps,.cp-controls,.cp-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.cp-jumps{margin:18px 0}
+.cp button,.cp select,.cp input,.cp textarea{font:inherit}.cp button{border:1px solid #735594;border-radius:.55rem;background:white;color:var(--accent);cursor:pointer;padding:.55rem .8rem;line-height:1.35}.cp button.primary,.cp button[aria-pressed=true]{background:var(--accent);color:#fff}.cp button:disabled{opacity:.5;cursor:not-allowed}
+.cp input:not([type=radio]),.cp select,.cp textarea{max-width:100%;border:1px solid #977bb3;background:#fff;color:var(--ink);border-radius:.4rem;padding:.48rem .62rem}.cp input[type=radio]{accent-color:var(--accent)}
+.cp-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0;overflow-wrap:anywhere}.cp-card h3{margin:.05em 0 .4em}
+.cp-example{background:var(--soft);border-radius:8px;padding:.55rem .75rem}.cp-muted{color:#554a68}.cp-actions{margin-top:12px}
+.cp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px;margin:12px 0}
+.cp-grid .cp-card{margin:0}.cp-card .cp-actions button{font-size:.9rem}.cp-controls label{display:grid;gap:3px;min-width:0;font-size:.95rem}
+.cp fieldset{margin:0 0 10px;min-width:0;padding:14px 14px 12px;border-radius:10px;border:1px solid var(--line)}.cp fieldset label{display:block;margin:.4rem 0;cursor:pointer}.cp legend{font-weight:650;padding:0 .25em}.cp-answer{margin-top:.65rem;color:#21442b}.cp-answer.wrong{color:#84322d}
+.cp textarea{width:100%;box-sizing:border-box;min-height:4rem}.cp details{margin-top:10px}.cp summary{cursor:pointer;color:var(--accent)}.cp-status{min-height:1.4em}.cp [hidden]{display:none!important}
+@media(max-width:420px){.cp{padding:14px 10px 30px}.cp-card{padding:12px}.cp-jumps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.cp-jumps button{padding:.5rem .2rem}}
+</style>
+<script defer src="study.js"></script>
+</head>
+<body>
+<header class="mini-nav"><div class="nav-wrap"><a class="brand" href="../index.html">FREN 101 <span>Study Hub</span></a><a class="vocab-search-link" href="../search/index.html">全站词汇搜索</a></div></header>
+<main class="cp">
+<section class="hero-banner"><div class="eyebrow">UBC · FREN 101 · WEEKS 1–4</div><h1>Chapitre préliminaire</h1><p>语法与句型 → 词汇 → 练习与听力。按 Canvas 的周次整理，题目、对话和小测为原创练习，不是老师试卷。</p></section>
+<nav class="cp-jumps" id="weeks" aria-label="学习周次"></nav>
+<section class="cp-card" id="overview" aria-live="polite"></section>
+<nav class="cp-jumps" aria-label="学习功能"><a href="#grammar">语法与句型</a> · <a href="#vocab">词汇与互译</a> · <a href="#practice">练习与小测</a> · <a href="#listening">听力</a></nav>
+<section id="grammar"><h2>语法与句型</h2><div id="points"></div></section>
+<section id="vocab"><h2>词汇与双向背诵</h2><div class="cp-controls"><label>英语 / 法语搜索<input id="wordFilter" type="search" placeholder="e.g. chair / chaise"></label><button type="button" id="wordAll" aria-pressed="false">全章词汇</button><label>显示方式<select id="cover"><option value="both">显示法语和英语</option><option value="hide-en">遮住英语</option><option value="hide-fr">遮住法语</option></select></label></div><div class="cp-grid" id="words"></div></section>
+<section id="practice"><h2>专项、随机填空与全章小测</h2><div class="cp-card">
+<div class="cp-controls"><label>练习模式<select id="mode"><option value="mixed">综合练习</option><option value="fill">随机填空</option><option value="grammar">语法专项</option><option value="en-fr">英译法</option><option value="fr-en">法译英</option><option value="mock">全章仿真练习</option></select></label><label>知识点<select id="topic"></select></label><label>题量<select id="size"><option>5</option><option selected>10</option><option>20</option><option>30</option><option value="all">全部</option></select></label><button id="start" class="primary" type="button">生成一轮</button><button id="mistakes" type="button">重做错题</button></div>
+<p class="cp-muted">题目优先避开上一轮。重音、标点和词汇题里的轻微拼写误差适当放宽；冠词、否定、词形和动词变位仍需正确。小测的开放题供自评。</p>
+<p id="progress" class="cp-status" role="status"></p><form id="quiz" hidden><div id="quizBody"></div><button id="grade" type="submit" class="primary">提交批改</button></form><p id="quizFeedback" class="cp-status" role="status" tabindex="-1"></p>
+</div></section>
+<section id="listening"><h2>听力与跟读</h2><p class="cp-muted">内置正常 / 慢速音频，配原创对话、理解题和可展开原文。词汇单独发音由设备法语语音提供。</p><div id="audioFeedback" class="cp-status" role="status"></div><div id="listens"></div></section>
+<noscript>请启用 JavaScript 以使用词汇、题库和朗读。</noscript>
+<p class="cp-muted">资料范围：FREN 101 Canvas 的 Week 1–4 周安排、课堂课件及第四周复习资料。这里没有上传老师讲义、教材音频或正式测验题。</p>
+</main>
+</body>
+</html>

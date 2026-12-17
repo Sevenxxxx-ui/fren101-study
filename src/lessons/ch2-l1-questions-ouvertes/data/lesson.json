@@ -1,0 +1,87 @@
+{
+  "id": "ch2-l1-questions-ouvertes",
+  "chapter": 2,
+  "lesson": 1,
+  "title": "Questions ouvertes",
+  "subtitle": "开放式与封闭式问句 · 描述与疑问词",
+  "sourcePpt": "Chapitre 2 Leçon 1 Questions ouvertes .pdf",
+  "pages": 16,
+  "teachingPages": [
+    4,
+    6,
+    8,
+    9,
+    10,
+    11
+  ],
+  "excludedPages": [
+    5,
+    7,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "wordEntries": 104,
+  "fillInQuestions": 80,
+  "examQuestionPool": 207,
+  "status": "published",
+  "grammarTopics": [
+    "être + (adverbe) + adjectif",
+    "avoir + les yeux / les cheveux / la peau",
+    "questions fermées avec intonation / est-ce que",
+    "questions ouvertes: mot interrogatif en fin de phrase ou avant est-ce que",
+    "comment / où / quand / qui / pourquoi / combien de / quoi / qu’est-ce que"
+  ],
+  "features": {
+    "trainer": "trainer.html",
+    "vocabulary": "vocabulary.html",
+    "fillIn": "fill-in.html",
+    "randomExam": "exam.html",
+    "mockExam": "mock-exam.html",
+    "grammar": "grammar.html"
+  },
+  "data": {
+    "words": "data/words.json",
+    "fillIn": "data/fill-in-questions.json",
+    "randomExam": "data/exam-questions.json",
+    "mockExam": "data/mock-exam-bank.json"
+  },
+  "note": "仅使用教学页 4、6、8–11 的词汇与语法。各类练习与阅读模板是从上述知识点重新编写，没有从原 PPT 的练习页 5、7、12–15 收录题目。第 16 页作业内容也未纳入。",
+  "grammarGuide": {
+    "path": "grammar.html",
+    "teachingPages": [
+      4,
+      6,
+      8,
+      9,
+      10,
+      11
+    ],
+    "sections": 6,
+    "selfChecks": 0
+  },
+  "randomExamBlueprint": {
+    "mixed20": {
+      "vocab": 5,
+      "interrogative": 5,
+      "conversion": 6,
+      "production": 4
+    },
+    "review": "grammar-only or all questions"
+  },
+  "vocabularyScope": "Teaching pages 4, 6, 8–11; standard mate with lecture spelling matte retained as accepted variant.",
+  "specialistTraining": {
+    "count": 80,
+    "sections": {
+      "01 · Question words": 14,
+      "02 · Closed questions": 16,
+      "03 · Open questions": 20,
+      "04 · Write questions from answers": 20,
+      "05 · Description review": 10
+    },
+    "mode": "grammar and sentence patterns",
+    "legacyAnswers": "previous browser storage retained; new exercise uses separate key"
+  }
+}

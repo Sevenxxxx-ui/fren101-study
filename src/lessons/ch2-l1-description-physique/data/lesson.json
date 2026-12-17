@@ -1,0 +1,87 @@
+{
+  "id": "ch2-l1-description-physique",
+  "chapter": 2,
+  "lesson": 1,
+  "title": "Description physique",
+  "subtitle": "人物外貌与性格描述",
+  "sourcePpt": "Chapitre 2 Leçon 1 Description physique (4).pdf",
+  "pages": 18,
+  "wordEntries": 79,
+  "fillInQuestions": 80,
+  "examQuestionPool": 100,
+  "status": "published",
+  "publishedAt": "2026-11-23",
+  "storageMode": "legacy-preserved",
+  "features": {
+    "trainer": "trainer.html",
+    "vocabulary": "vocabulary.html",
+    "fillIn": "fill-in.html",
+    "randomExam": "exam.html",
+    "mockExam": "mock-exam.html",
+    "grammar": "grammar.html"
+  },
+  "data": {
+    "words": "data/words.json",
+    "fillIn": "data/fill-in-questions.json",
+    "randomExam": "data/exam-questions.json",
+    "mockExam": "data/mock-exam-bank.json"
+  },
+  "scopeNote": "教学词汇及指定目标形容词；不考仅在课堂活动或练习中出现的非核心词；不复刻原练习。",
+  "mockExamFormat": "II. Compréhension de l’écrit; III. Grammaire & vocabulaire; IV. Production écrite",
+  "grammarGuide": {
+    "path": "grammar.html",
+    "teachingPages": [
+      4,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15
+    ],
+    "sections": 5,
+    "selfChecks": 0
+  },
+  "vocabularyScope": {
+    "removedIds": [
+      70,
+      71,
+      74,
+      75,
+      77,
+      78,
+      80,
+      81,
+      82,
+      83,
+      84,
+      90,
+      91
+    ],
+    "retainedTargetWordListPage": 12,
+    "teachingPages": [
+      4,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15
+    ]
+  },
+  "specialistTraining": {
+    "count": 80,
+    "sections": {
+      "AVOIR / ÊTRE": 20,
+      "Describe a person": 16,
+      "Adverbs of degree": 12,
+      "Negation": 12,
+      "Questions and answers": 10,
+      "Combine descriptions": 10
+    },
+    "mode": "grammar and sentence patterns",
+    "legacyAnswers": "previous browser storage retained; new exercise uses separate key"
+  }
+}

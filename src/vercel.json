@@ -1,0 +1,1 @@
+{"version":2,"cleanUrls":false,"trailingSlash":false,"buildCommand":"node oral-audio-build.mjs","installCommand":"npm install --no-audit --no-fund","outputDirectory":"public"}
