@@ -6,7 +6,9 @@ const valid=(q,s)=>{
   const allowed=new Set(q.options.map(x=>normalize(x)));
   return tokens.length===5&&new Set(tokens).size===5&&tokens.every(x=>allowed.has(x));
  }
- return Boolean(normalize(s,q.accent))&&q.answers.some(x=>normalize(x,q.accent)===normalize(s,q.accent));
+ if(!normalize(s,q.accent))return false;
+ if(q.accent||!globalThis.FrenGrade)return q.answers.some(x=>normalize(x,q.accent)===normalize(s,q.accent));
+ return ['exact','near'].includes(globalThis.FrenGrade.grammarAssess(s,q.answers));
 };
 const missing=(q,s)=>!normalize(s,q.accent);
 const verbForms=Object.fromEntries(Object.entries({
