@@ -124,9 +124,6 @@ function p033Word(a,b){
   if(!rivals.some(k=>distance(compact(a),compact(k))<=cd))return true;
  }
  if(b.length<4||d>(b.length>=10?3:b.length>=6?2:1)||Math.min(a.length,b.length)/Math.max(a.length,b.length)<.70)return false;
- // P034: a non-word third-person plural spelling -ont instead of -ent is tolerated
- // when the stem is unchanged; real conjugated forms are rejected above.
- if(vb&&b.endsWith('ent')&&a===b.slice(0,-3)+'ont')return true;
  if(vb){if(p033End(a,true)!==p033End(b,true))return false;}
  else if(ad){if(p033End(a,false)!==p033End(b,false))return false;}
  else if(/[sx]$/.test(a)!==/[sx]$/.test(b))return false;
@@ -153,3 +150,6 @@ g.FrenGrade=Object.freeze({norm,distance,assess:p033Assess,grammarAssess,grammar
 })(typeof globalThis!=='undefined'?globalThis:window);
 /* P045: independent word-search gesture loader; scoring code above is unchanged. */
 (()=>{if(typeof document==='undefined'||!document.head||!document.createElement||!document.head.appendChild)return;if(document.querySelector?.('script[data-fren-word-search]'))return;const s=document.createElement('script');s.src='/assets/word-search.js?v=45';s.setAttribute('data-fren-word-search','');document.head.appendChild(s);})();
+
+/* Revision Final balanced sampler: load only on Document 1. */
+(()=>{if(typeof document==='undefined'||typeof location==='undefined'||!location.pathname.endsWith('/revision-final-document-1.html'))return;const load=()=>{const s=document.createElement('script');s.src='/review/revision-balanced.js';document.head.appendChild(s)};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',load,{once:true});else load()})();
