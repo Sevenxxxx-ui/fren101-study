@@ -75,7 +75,7 @@ with tempfile.TemporaryDirectory() as tmp:
                     output.writeframes(data.tobytes())
                 print(key,label,rate,round(len(data)/rate,2))
 `;
-execFileSync('uv',['run','--no-project','--python','3.11','--with','piper-tts==1.3.0','python','-c',generate],{stdio:'inherit'});
+execFileSync('uv',['run','--no-project','--with','piper-tts==1.3.0','python','-c',generate],{stdio:'inherit',env:{...process.env,UV_PYTHON_DOWNLOADS:'automatic',UV_PYTHON:'>=3.10,<3.14'}});
 const page='public/review/listening-skills.html';
 fs.writeFileSync(page,fs.readFileSync(page,'utf8').replace('音频是自编合成示范。','法语 AI 女声 · <a href="https://huggingface.co/rhasspy/piper-voices/blob/main/fr/fr_FR/siwis/medium/MODEL_CARD">Piper / SIWIS</a>（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）。').replace('course-skills.js"','course-skills.js?v=siwis1"'));
 const player='public/review/course-skills.js';
